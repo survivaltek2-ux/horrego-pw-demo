@@ -1,5 +1,5 @@
 const IMG = {
-  "hero-driveway.jpg": "https://raw.githubusercontent.com/survivaltek2-ux/horrego-pw-demo/main/img/hero-driveway.jpg",
+  "hero-driveway.jpg": "https://raw.githubusercontent.com/survivaltek2-ux/horrego-pw-demo/main/img/hero.jpg",
   "work-house.jpg": "https://raw.githubusercontent.com/survivaltek2-ux/horrego-pw-demo/main/img/work-house.jpg",
   "work-patio.jpg": "https://raw.githubusercontent.com/survivaltek2-ux/horrego-pw-demo/main/img/work-patio.jpg"
 };
